@@ -4,10 +4,10 @@
 
 **Browser-Based API Discovery, OWASP Security Header Audit & Local JWT Inspector**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-api--sentinel--abhay.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://api-sentinel-abhay.netlify.app)
 [![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![OWASP API](https://img.shields.io/badge/Focus-OWASP_API_Security-10B981?style=for-the-badge)](#)
-[![Netlify Ready](https://img.shields.io/badge/Netlify-Ready-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
 
 [Features](#-key-features) • [Security Checks](#-automated-security-checks) • [Project Structure](#-project-structure) • [Run Locally](#-run-locally)
 
